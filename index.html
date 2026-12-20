@@ -42,17 +42,9 @@
   .hero h2 { font-size: clamp(1.9rem, 6.5vw, 2.6rem); line-height: 1.15; font-weight: 800; }
   .hero h2 em { color: var(--pink); font-style: normal; }
   .hero p { margin-top: 14px; color: var(--muted); font-size: 1.05rem; max-width: 34em; }
-  .cta { margin-top: 28px; }
-  .btn {
-    display: block; width: 100%; max-width: 480px;
-    background: var(--pink); color: #fff;
-    text-decoration: none; text-align: center;
-    font-size: 1.2rem; font-weight: 800;
-    padding: 20px 24px; border-radius: 999px;
-    box-shadow: 0 10px 30px rgba(255, 45, 130, 0.35);
-  }
-  .btn:active { transform: scale(0.98); }
-  .btn-note { margin-top: 12px; color: var(--muted); font-size: 0.9rem; }
+  .embed { margin-top: 30px; background: #fff; border-radius: 18px; padding: 10px; box-shadow: 0 12px 40px rgba(255, 45, 130, 0.18); }
+  .embed iframe { border: 0; border-radius: 12px; width: 100%; height: 880px; display: block; }
+  .btn-note { margin-top: 14px; color: var(--muted); font-size: 0.9rem; }
   .btn-note a { color: var(--blue); text-decoration: none; }
   .steps { margin-top: 44px; display: grid; gap: 14px; }
   .step {
@@ -69,7 +61,6 @@
   .step p { color: var(--muted); font-size: 0.95rem; margin-top: 2px; }
   .bur { margin-top: 26px; text-align: center; color: var(--muted); font-size: 0.95rem; }
   .bur b { color: var(--text); font-weight: 700; }
-  .midcta { margin-top: 34px; text-align: center; }
   footer { margin-top: 56px; border-top: 1px solid var(--line); padding: 26px 0 40px; }
   footer p { color: var(--muted); font-size: 0.85rem; }
   footer a { color: var(--blue); text-decoration: none; }
@@ -91,11 +82,12 @@
   <main>
     <section class="hero">
       <h2>Your place, spotless.<br><em>Booked in 2 minutes.</em></h2>
-      <p>We match NYC homes with trusted cleaning and junk removal pros. Real people, upfront pricing, no runaround.</p>
-      <div class="cta">
-        <a class="btn" href="https://tally.so/r/PREoWP" target="_blank" rel="noopener">Book a cleaner or hauler &rarr;</a>
-        <p class="btn-note">Questions? <a href="mailto:contact@boroughclean.net">contact@boroughclean.net</a></p>
+      <p>We match NYC homes with trusted cleaning and junk removal pros. Real people, upfront pricing, no runaround. Fill out the form right here &mdash; no new tab.</p>
+      <div class="embed">
+        <iframe src="https://tally.so/embed/PREoWP" data-tally-src="https://tally.so/embed/PREoWP" title="Book a cleaner or hauler" loading="lazy" width="100%" height="880" frameborder="0" marginheight="0" marginwidth="0"></iframe>
       </div>
+      <script src="https://tally.so/widgets/embed.js"></script>
+      <p class="btn-note">Questions? <a href="mailto:contact@boroughclean.net">contact@boroughclean.net</a></p>
     </section>
 
     <section class="steps">
@@ -114,10 +106,6 @@
     </section>
 
     <p class="bur"><b>Serving all five boroughs</b> &middot; Brooklyn, Queens, Manhattan, the Bronx &amp; Staten Island</p>
-
-    <div class="midcta">
-      <a class="btn" href="https://tally.so/r/PREoWP" target="_blank" rel="noopener">Book now — it takes 2 minutes</a>
-    </div>
   </main>
 
   <footer>
