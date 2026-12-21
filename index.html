@@ -16,7 +16,7 @@
 <link rel="apple-touch-icon" href="/badge.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Who cleans my home?","acceptedAnswer":{"@type":"Answer","text":"Vetted independent contractors. Borough Clean is a matching service: we pair your job with a local pro who has been reviewed by our team before joining."}},
+{"@type":"Question","name":"Who cleans my home?","acceptedAnswer":{"@type":"Answer","text":"Vetted independent contractors. Every pro applies, gets interviewed by our team, and signs our contractor agreement before they can be matched."}},
 {"@type":"Question","name":"How does pricing work?","acceptedAnswer":{"@type":"Answer","text":"Your matched pro quotes a flat price based on your space and what you need. You approve the quote before anything is booked, and Borough Clean adds no platform fee on top."}},
 {"@type":"Question","name":"Which areas do you serve?","acceptedAnswer":{"@type":"Answer","text":"All five boroughs: Brooklyn, Queens, Manhattan, the Bronx and Staten Island."}},
 {"@type":"Question","name":"Can I book a same-day cleaning?","acceptedAnswer":{"@type":"Answer","text":"Often, yes. Fill out the form with your date and we will tell you right away if a pro with an open slot can make it."}},
@@ -127,10 +127,12 @@ footer a{color:var(--pink);font-weight:600}
     <span class="kicker">NYC &middot; Cleaning &amp; Junk Removal</span>
     <h1>A cleaner home,<br>without the <span class="hl">runaround</span>.</h1>
     <p class="sub">Borough Clean matches New York homes and offices with vetted local cleaning and junk removal pros. Tell us about your space, approve a flat quote, and book in about two minutes.</p>
+    <p class="sub" style="font-weight:600;color:var(--ink)">Tell us about your space &#8594; get a flat quote &#8594; approve it &#8594; book.</p>
     <div class="chips">
       <span class="chip p">Vetted local pros</span>
       <span class="chip y">Flat quote, approved by you</span>
       <span class="chip b">No platform fees</span>
+      <span class="chip p">Same-day when a pro&#8217;s open</span>
     </div>
     <div class="ctas">
       <a class="btn" href="#book">Book your clean</a>
@@ -146,11 +148,11 @@ footer a{color:var(--pink);font-weight:600}
       <p>One form covers the whole list. Pick the job that fits your place.</p>
     </div>
     <div class="grid3">
+      <div class="card svc"><div class="icon y"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div><h3>Same-day &amp; last-minute</h3><p>Need it today or tomorrow? Pick your date on the form and we will check which vetted pros have open slots.</p></div>
       <div class="card svc"><div class="icon p"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg></div><h3>Standard cleaning</h3><p>A full once-over of your space: kitchen, bathrooms, floors, surfaces and trash out.</p></div>
       <div class="card svc"><div class="icon y"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 6.2L21 9l-5 4.2L17.5 20 12 16.6 6.5 20 8 13.2 3 9l6.6-.8z"/></svg></div><h3>Deep cleaning</h3><p>Baseboards, inside the fridge, grime and buildup. The reset your place has been asking for.</p></div>
       <div class="card svc"><div class="icon b"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 21V13"/></svg></div><h3>Move-in / move-out</h3><p>Empty or full home, made spotless so your deposit comes back and your new place starts fresh.</p></div>
       <div class="card svc"><div class="icon b"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 21V5a1 1 0 011-1h9a1 1 0 011 1v16M15 9h4a1 1 0 011 1v11M2 21h20M8 8h3M8 12h3M8 16h3"/></svg></div><h3>Office &amp; commercial</h3><p>One-time or recurring cleans for studios, storefronts and small offices, after hours if you like.</p></div>
-      <div class="card svc"><div class="icon y"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div><h3>Same-day &amp; last-minute</h3><p>Company on the way? Ask and we will check which pro has an open slot today.</p></div>
       <div class="card svc"><div class="icon p"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 16V7a1 1 0 011-1h11v10M13 9h5l4 4v3h-2"/><circle cx="6" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/><path d="M8 17.5h7"/></svg></div><h3>Junk removal &amp; hauling</h3><p>Furniture, boxes, renovation debris. Your pro hauls it away and disposes of it properly.</p></div>
     </div>
   </div>
@@ -166,7 +168,17 @@ footer a{color:var(--pink);font-weight:600}
       <div class="card step"><span class="stepnum p">1</span><div><h3>Tell us about your job</h3><p>Fill the two-minute form below: what you need, your borough, and when.</p></div></div>
       <div class="card step"><span class="stepnum y">2</span><div><h3>We match and quote</h3><p>We pair your job with a vetted local pro and come back with a flat price for your approval.</p></div></div>
       <div class="card step"><span class="stepnum b">3</span><div><h3>They show up, you relax</h3><p>Your pro confirms the details directly, does the work, and you settle up with them after.</p></div></div>
+        <div class="band yellow" style="margin-top:22px">
+      <h3 style="font-size:1.15rem;margin-bottom:8px">Typical ranges</h3>
+      <p style="margin-bottom:10px">Final flat quote is based on your actual space:</p>
+      <ul>
+        <li><span class="dot y"></span>Studio / 1-bed standard clean: $130&#8211;190</li>
+        <li><span class="dot p"></span>1&#8211;2 bed deep clean: $220&#8211;320</li>
+        <li><span class="dot b"></span>Move-out clean: from $250</li>
+        <li><span class="dot y"></span>Junk removal: quoted from your photos or description</li>
+      </ul>
     </div>
+</div>
   </div>
 </section>
 
@@ -195,11 +207,12 @@ footer a{color:var(--pink);font-weight:600}
         </ul>
       </div>
       <div class="card">
-        <h3 style="font-weight:800;font-size:1.05rem;margin-bottom:12px">Trust, in plain terms</h3>
+        <h3 style="font-weight:800;font-size:1.05rem;margin-bottom:12px">How we vet, in plain terms</h3>
         <ul style="list-style:none">
-          <li style="display:flex;gap:10px;margin-top:10px;font-size:.95rem"><span class="dot p"></span>Pros are independent contractors reviewed by our team before they join.</li>
-          <li style="display:flex;gap:10px;margin-top:10px;font-size:.95rem"><span class="dot b"></span>Details get confirmed directly with your pro before they arrive.</li>
-          <li style="display:flex;gap:10px;margin-top:10px;font-size:.95rem"><span class="dot y"></span>Not happy with the clean? Tell us within 48 hours and we work to make it right.</li>
+          <li style="display:flex;gap:10px;margin-top:10px;font-size:.95rem"><span class="dot p"></span>Every pro applies, gets interviewed by our team, and signs our contractor agreement before they can be matched.</li>
+          <li style="display:flex;gap:10px;margin-top:10px;font-size:.95rem"><span class="dot b"></span>We review work history and check references before a pro takes their first job through us.</li>
+          <li style="display:flex;gap:10px;margin-top:10px;font-size:.95rem"><span class="dot y"></span>You know who is coming before they arrive: details get confirmed directly with your pro.</li>
+          <li style="display:flex;gap:10px;margin-top:10px;font-size:.95rem"><span class="dot p"></span>Not happy with the clean? Tell us within 48 hours and we work to make it right.</li>
         </ul>
       </div>
     </div>
@@ -210,7 +223,7 @@ footer a{color:var(--pink);font-weight:600}
   <div class="wrap">
     <div class="sec-head"><h2>Questions, answered</h2></div>
     <div class="faq">
-      <details open><summary>Who cleans my home?</summary><p>Vetted independent contractors. Borough Clean is a matching service: we pair your job with a local pro who has been reviewed by our team before joining.</p></details>
+      <details open><summary>Who cleans my home?</summary><p>Vetted independent contractors. Every pro applies, gets interviewed by our team, and signs our contractor agreement before they can be matched. We review their work history before their first job, and you know who is coming before they arrive.</p></details>
       <details><summary>How does pricing work?</summary><p>Your matched pro quotes a flat price based on your space and what you need. You approve it before anything is booked, and we add no platform fee on top.</p></details>
       <details><summary>Which areas do you serve?</summary><p>All five boroughs: Brooklyn, Queens, Manhattan, the Bronx and Staten Island.</p></details>
       <details><summary>Can I book a same-day cleaning?</summary><p>Often, yes. Fill out the form with your date and we will tell you right away if a pro with an open slot can make it.</p></details>
@@ -227,9 +240,9 @@ footer a{color:var(--pink);font-weight:600}
   <div class="wrap">
     <div class="sec-head">
       <h2>Book your clean</h2>
-      <p>Fill it out right here. It takes about two minutes, and no new tab opens.</p>
-    </div>
-    <iframe data-tally-src="https://tally.so/embed/PREoWP?alignLeft=1&hideTitle=1&transparentBackground=1" loading="lazy" width="100%" height="880" frameborder="0" marginheight="0" marginwidth="0" title="Book a Cleaner or Hauler"></iframe>
+      <p>Fill it out right here: the service, your borough, a bit about the space and your preferred date. About two minutes, no new tab opens.</p>
+    </div>    <iframe data-tally-src="https://tally.so/embed/PREoWP?alignLeft=1&hideTitle=1&transparentBackground=1" loading="lazy" width="100%" height="880" frameborder="0" marginheight="0" marginwidth="0" title="Book a Cleaner or Hauler"></iframe>
+      <p style="text-align:center;margin-top:14px;font-weight:600;color:var(--ink)">We usually reply with your flat quote within a few hours, often faster for same-day requests. Approve it and we book your pro.</p>
   </div>
 </section>
 </main>
