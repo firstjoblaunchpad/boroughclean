@@ -3,10 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Borough Clean — NYC House Cleaning &amp; Junk Removal, Booked in 2 Minutes</title>
-<meta name="description" content="Borough Clean matches NYC homes and offices with vetted local cleaning and junk removal pros. Flat quotes approved by you, pay at booking, all five boroughs. Book in 2 minutes.">
+<meta name="color-scheme" content="light">
+<title>Borough Clean — NYC Cleaning &amp; Junk Removal | Flat Quote, Vetted Local Pros</title>
+<meta name="description" content="Borough Clean matches NYC homes and offices with vetted local cleaning and junk removal pros. Flat quotes approved by you before you pay. All five boroughs.">
 <link rel="canonical" href="https://boroughclean.net/">
-<meta property="og:title" content="Borough Clean — NYC Cleaning &amp; Junk Removal, Booked in 2 Minutes">
+<meta property="og:title" content="Borough Clean — NYC Cleaning &amp; Junk Removal | Flat Quote, Vetted Local Pros">
 <meta property="og:description" content="Vetted local pros. Flat quotes you approve first. Serving Brooklyn, Queens, Manhattan, the Bronx and Staten Island.">
 <meta property="og:url" content="https://boroughclean.net/">
 <meta property="og:image" content="https://boroughclean.net/badge.png">
@@ -33,12 +34,14 @@
   --radius:20px;
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;color-scheme:light}
+html,body{overflow-x:hidden;overflow-x:clip}
+section[id]{scroll-margin-top:96px}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
 img{max-width:100%}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.98);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
 .topbar{background:var(--pink);color:#fff;font-size:.95rem}
 .topbar-in{display:flex;flex-wrap:wrap;gap:2px 24px;justify-content:space-between;padding-top:12px;padding-bottom:12px}
@@ -66,6 +69,7 @@ h1 .hl{color:var(--pink)}
 .chip.y{background:var(--yellow-soft);color:#8a6100}
 .chip.b{background:var(--blue-soft);color:#1a5f93}
 .ctas{display:flex;gap:12px;justify-content:center;margin-top:28px;flex-wrap:wrap}
+.microcopy{margin-top:12px;font-size:.85rem;font-weight:600;color:var(--muted)}
 section{padding:64px 0}
 .sec-head{text-align:center;max-width:640px;margin:0 auto 40px}
 .sec-head h2{font-size:clamp(1.6rem,3.6vw,2.2rem);letter-spacing:-.02em;font-weight:800}
@@ -129,7 +133,7 @@ footer a{color:var(--pink);font-weight:600}
       <a href="#faq">FAQ</a>
       <a href="/join.html">Join the crew</a>
     </nav>
-    <a class="btn" href="#book">Book now</a>
+    <a class="btn" href="#book">Get a flat quote</a>
   </div>
 </header>
 
@@ -138,7 +142,7 @@ footer a{color:var(--pink);font-weight:600}
   <div class="wrap">
     <span class="kicker">NYC &middot; Cleaning &amp; Junk Removal</span>
     <h1>A cleaner home,<br>without the <span class="hl">runaround</span>.</h1>
-    <p class="sub">Borough Clean matches New York homes and offices with vetted local cleaning and junk removal pros. Tell us about your space, approve a flat quote, and book in about two minutes.</p>
+    <p class="sub">Flat quote approved by you before you pay. Vetted local cleaning and junk removal pros, all five boroughs.</p>
     <p class="sub" style="font-weight:600;color:var(--ink)">Tell us about your space &#8594; get a flat quote &#8594; approve it &#8594; book.</p>
     <div class="chips">
       <span class="chip p">Vetted local pros</span>
@@ -147,9 +151,10 @@ footer a{color:var(--pink);font-weight:600}
       <span class="chip p">Same-day when a pro&#8217;s open</span>
     </div>
     <div class="ctas">
-      <a class="btn" href="#book">Book your clean</a>
+      <a class="btn" href="#book">Get my flat quote</a>
       <a class="btn ghost" href="#services">See what we handle</a>
     </div>
+    <p class="microcopy">Request in ~2 minutes · Quote usually within a few hours · No account needed</p>
   </div>
 </section>
 
@@ -178,7 +183,7 @@ footer a{color:var(--pink);font-weight:600}
     </div>
     <div class="grid3">
       <div class="card step"><span class="stepnum p">1</span><div><h3>Tell us about your job</h3><p>Fill the two-minute form below: what you need, your borough, and when.</p></div></div>
-      <div class="card step"><span class="stepnum y">2</span><div><h3>We match and quote</h3><p>We pair your job with a vetted local pro and come back with a flat price for your approval.</p></div></div>
+      <div class="card step"><span class="stepnum y">2</span><div><h3>We match and quote</h3><p>We send your flat quote — usually within a few hours. You approve it before paying.</p></div></div>
       <div class="card step"><span class="stepnum b">3</span><div><h3>They show up, you relax</h3><p>Your pro confirms the details and does the work. You paid when you booked, so there is nothing to settle on the day.</p></div></div>
         <div class="band yellow" style="margin-top:22px">
       <h3 style="font-size:1.15rem;margin-bottom:8px">Starting prices</h3>
@@ -272,8 +277,8 @@ footer a{color:var(--pink);font-weight:600}
       <p>Fill it out right here: the service, your borough, a bit about the space and your preferred date. About two minutes, no new tab opens.</p>
     </div>    <iframe data-tally-src="https://tally.so/embed/PREoWP?alignLeft=1&hideTitle=1&transparentBackground=1" loading="lazy" width="100%" height="880" frameborder="0" marginheight="0" marginwidth="0" title="Book a Cleaner or Hauler"></iframe>
       <p style="text-align:center;margin-top:14px;font-weight:600;color:var(--ink)">We usually reply with your flat quote within a few hours, often faster for same-day requests. Approve it and we book your pro.</p>
-      <p style="text-align:center;margin-top:10px;color:var(--muted);font-size:.93rem">A friend sent you? Mention them on the form: you get a $10 credit when their first booking is completed, up to $500 in referral credits a year.</p>
-          <p style="text-align:center;margin-top:6px;color:var(--muted);font-size:.85rem">Referral bonuses apply to new Borough Clean customers and clients only. You can earn up to $500 in referral bonuses per year.</p>
+      <p style="text-align:center;margin-top:10px;color:var(--muted);font-size:.93rem">Refer a friend: after their first booking is completed, you get a $10 credit toward a future clean. Up to $500 in referral credits a year.</p>
+          <p style="text-align:center;margin-top:6px;color:var(--muted);font-size:.85rem">Referral credits apply to new Borough Clean customers only, up to $500 per year.</p>
   </div>
 </section>
 </main>
@@ -281,7 +286,7 @@ footer a{color:var(--pink);font-weight:600}
 <footer>
   <div class="wrap frow">
     <div><strong style="color:var(--ink)">Borough Clean</strong> &middot; a matching service for NYC cleaning &amp; junk removal</div>
-    <div>contact@boroughclean.net &middot; <a href="https://x.com/BoroughClean">@BoroughClean</a> &middot; <a href="/join.html">Join the crew</a></div>
+    <div>contact@boroughclean.net &middot; <a href="https://x.com/BoroughClean">@BoroughClean</a> &middot; <a href="https://instagram.com/boroughcleannyc">@boroughcleannyc</a> &middot; <a href="/join.html">Join the crew</a></div>
   </div>
   <div class="wrap" style="margin-top:10px;font-size:.82rem">Cleaners and haulers on our platform are independent contractors. Services are provided by those pros, matched by Borough Clean.</div>
 </footer>
